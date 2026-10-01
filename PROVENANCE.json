@@ -1,0 +1,21 @@
+{
+  "schema": "f1c.public_corpus_provenance.v1",
+  "snapshot_date": "2026-10-01",
+  "executable_label_from_research_export": "F1 Challenge Online.exe",
+  "image_base_from_string_export": "0x00400000",
+  "decompiler": "Hex-Rays",
+  "tool_version": null,
+  "raw_export_period": "2026-07",
+  "typed_export_created": "2026-09-30T13:59:35+0300",
+  "source_database_sha256": "A918E26999CC16625E5DFEDEA38A2CB9DD0AB2A490FA88000E439527A0107408",
+  "typed_database_sha256": "7D88668955ED735AC7DC40E70A4ADBDD44B9A904AE1500A33CED0F44A415186E",
+  "executable_sha256": null,
+  "executable_hash_status": "Not independently reconciled for this public snapshot; database hashes must not be substituted.",
+  "pseudocode_bytes_preserved": true,
+  "trust": "TYPED_HEXRAYS: machine decompilation of the typed IDB. Types come from reviewed SDK layouts; function names mix reviewed SDK names with older DERIVED IDB names. The raw pseudocode/raw/ corpus remains preserved evidence.",
+  "name_changes_between_layers": 17,
+  "types_referenced_without_definitions": [
+    "F1CVehicle",
+    "F1CPitMachine"
+  ]
+}
