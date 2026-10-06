@@ -4,6 +4,10 @@ A public study corpus of the executable identified in the research export as **F
 
 This repository contains **7,132 decompiled functions in two representations**. Both cover exactly the same function addresses. It is a snapshot of decompiler output, not the original developer source, a compilable game project, or a claim that every expression and name has been verified.
 
+## Browse without GitHub truncation
+
+Each representation is split into 15 address-range folders, with at most 500 C files in each. Folder names give the first and last function address. Raw and typed versions use the same grouping. All 14,264 C files retain their original bytes; FUNCTION_INDEX.csv and SHA256SUMS use the new paths.
+
 ## Start reading
 
 - [Typed pseudocode](pseudocode/typed): September 30, 2026 export with reviewed game-object layouts and selected reviewed function names applied. Other names remain inherited interpretations.
